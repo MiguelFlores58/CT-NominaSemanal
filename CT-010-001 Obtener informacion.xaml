@@ -156,13 +156,13 @@
       <x:Boolean x:Key="ShouldCollapseAll">False</x:Boolean>
     </scg:Dictionary>
   </sap:WorkflowViewStateService.ViewState>
-  <Sequence sap:VirtualizedContainerService.HintSize="1326,4384" sap2010:WorkflowViewState.IdRef="Sequence_38">
+  <Sequence sap:VirtualizedContainerService.HintSize="1313,4344" sap2010:WorkflowViewState.IdRef="Sequence_38">
     <sap:WorkflowViewStateService.ViewState>
       <scg:Dictionary x:TypeArguments="x:String, x:Object">
         <x:Boolean x:Key="IsExpanded">True</x:Boolean>
       </scg:Dictionary>
     </sap:WorkflowViewStateService.ViewState>
-    <Sequence DisplayName="Main Sequence" sap:VirtualizedContainerService.HintSize="770,4361" sap2010:WorkflowViewState.IdRef="Sequence_41">
+    <Sequence DisplayName="Main Sequence" sap:VirtualizedContainerService.HintSize="770,4321" sap2010:WorkflowViewState.IdRef="Sequence_41">
       <Sequence.Variables>
         <Variable x:TypeArguments="x:String" Name="vPathArchivos" />
       </Sequence.Variables>
@@ -172,13 +172,13 @@
           <x:Boolean x:Key="IsPinned">False</x:Boolean>
         </scg:Dictionary>
       </sap:WorkflowViewStateService.ViewState>
-      <uix:NApplicationCard AttachMode="ByInstance" DisplayName="Use Remote Desktop: 10.112.20.12 - Conexión a Escritorio remoto" sap:VirtualizedContainerService.HintSize="736,4278" sap2010:WorkflowViewState.IdRef="NApplicationCard_4" ScopeGuid="40d1581b-3006-4eb1-9451-109cfef30c3c" Timeout="60" Version="V2">
+      <uix:NApplicationCard AttachMode="ByInstance" DisplayName="Use Remote Desktop: 10.112.20.12 - Conexión a Escritorio remoto" sap:VirtualizedContainerService.HintSize="736,4238" sap2010:WorkflowViewState.IdRef="NApplicationCard_4" ScopeGuid="40d1581b-3006-4eb1-9451-109cfef30c3c" Timeout="60" Version="V2">
         <uix:NApplicationCard.Body>
           <ActivityAction x:TypeArguments="x:Object">
             <ActivityAction.Argument>
               <DelegateInArgument x:TypeArguments="x:Object" Name="WSSessionData" />
             </ActivityAction.Argument>
-            <Sequence DisplayName="Do" sap:VirtualizedContainerService.HintSize="702,3962" sap2010:WorkflowViewState.IdRef="Sequence_57">
+            <Sequence DisplayName="Do" sap:VirtualizedContainerService.HintSize="702,3922" sap2010:WorkflowViewState.IdRef="Sequence_57">
               <sap:WorkflowViewStateService.ViewState>
                 <scg:Dictionary x:TypeArguments="x:String, x:Object">
                   <x:Boolean x:Key="IsExpanded">True</x:Boolean>
@@ -431,7 +431,7 @@
                   </uix:NApplicationCard.TargetApp>
                 </uix:NApplicationCard>
               </Sequence>
-              <uix:NApplicationCard AttachMode="ByInstance" DisplayName="Use Remote Desktop: Sistema de Precios Unitarios           TRIO SOPORTE EMPRESARIAL S.A. DE C.V.    " sap:VirtualizedContainerService.HintSize="668,3786" sap2010:WorkflowViewState.IdRef="NApplicationCard_7" ScopeGuid="8047849b-c372-4dab-b465-6a962d902927" Timeout="60" Version="V2">
+              <uix:NApplicationCard AttachMode="ByInstance" DisplayName="Use Remote Desktop: Sistema de Precios Unitarios           TRIO SOPORTE EMPRESARIAL S.A. DE C.V.    " sap:VirtualizedContainerService.HintSize="668,3746" sap2010:WorkflowViewState.IdRef="NApplicationCard_7" ScopeGuid="8047849b-c372-4dab-b465-6a962d902927" Timeout="60" Version="V2">
                 <uix:NApplicationCard.Body>
                   <ActivityAction x:TypeArguments="x:Object">
                     <ActivityAction.Argument>
@@ -701,7 +701,7 @@
                           </uix:NCheckState.Target>
                         </uix:NCheckState>
                       </Sequence>
-                      <Sequence DisplayName="Obtener Tarjetas" sap:VirtualizedContainerService.HintSize="520,57" sap2010:WorkflowViewState.IdRef="Sequence_88">
+                      <Sequence DisplayName="Obtener Tarjetas" sap:VirtualizedContainerService.HintSize="1160,5864" sap2010:WorkflowViewState.IdRef="Sequence_88">
                         <sap:WorkflowViewStateService.ViewState>
                           <scg:Dictionary x:TypeArguments="x:String, x:Object">
                             <x:Boolean x:Key="IsExpanded">False</x:Boolean>
@@ -734,13 +734,13 @@
                             <uix:TargetAnchorable CvTextArea="205, 197, 107, 13" CvTextArgument="Emision Tarjetas Obra" CvType="Text" DesignTimeRectangle="205, 197, 107, 14" DesignTimeScaleFactor="1" ElementType="Text" FriendlyName="'Emision Tarjetas Obra'" Guid="6d5f378f-e340-4204-a3ff-b3b304d2fb9d" InformativeScreenshot="4c910d988f0df07846e45a0e77c70a13.png" ScopeSelectorArgument="&lt;rdp app='mstsc.exe' cls='TscShellContainerClass' title='10.112.20.12 - Conexión a Escritorio remoto' /&gt;&lt;wnd app='sisun.exe' cls='FNWND*' title='Sistema de Precios Unitarios           TRIO SOPORTE EMPRESARIAL *' /&gt;" SearchSteps="CV" TargetType="ComputerVisionBased" Version="V2" Visibility="Interactive" />
                           </uix:NClick.Target>
                         </uix:NClick>
-                        <uix:NApplicationCard AttachMode="ByInstance" DisplayName="Use Remote Desktop: Emisión Tarjetas Obra [W_SUN340]" sap:VirtualizedContainerService.HintSize="1126,4816" sap2010:WorkflowViewState.IdRef="NApplicationCard_9" ScopeGuid="b26c97df-2ce4-49e6-bf8e-318a91128d49" Timeout="60" Version="V2">
+                        <uix:NApplicationCard AttachMode="ByInstance" DisplayName="Use Remote Desktop: Emisión Tarjetas Obra [W_SUN340]" sap:VirtualizedContainerService.HintSize="1126,4635" sap2010:WorkflowViewState.IdRef="NApplicationCard_9" ScopeGuid="b26c97df-2ce4-49e6-bf8e-318a91128d49" Timeout="60" Version="V2">
                           <uix:NApplicationCard.Body>
                             <ActivityAction x:TypeArguments="x:Object">
                               <ActivityAction.Argument>
                                 <DelegateInArgument x:TypeArguments="x:Object" Name="WSSessionData" />
                               </ActivityAction.Argument>
-                              <Sequence DisplayName="Do" sap:VirtualizedContainerService.HintSize="1092,4498" sap2010:WorkflowViewState.IdRef="Sequence_70">
+                              <Sequence DisplayName="Do" sap:VirtualizedContainerService.HintSize="1092,4310" sap2010:WorkflowViewState.IdRef="Sequence_70">
                                 <sap:WorkflowViewStateService.ViewState>
                                   <scg:Dictionary x:TypeArguments="x:String, x:Object">
                                     <x:Boolean x:Key="IsExpanded">True</x:Boolean>
@@ -753,7 +753,7 @@
                                         <DelegateInArgument x:TypeArguments="x:Object" Name="CVSessionData" />
                                       </ActivityAction.Argument>
                                       <Sequence DisplayName="Do" sap2010:WorkflowViewState.IdRef="Sequence_75">
-                                        <p:CvClickWithDescriptor DelayBefore="{x:Null}" DelayMS="{x:Null}" DelayScreenshotAfterScroll="{x:Null}" SendWindowMessages="{x:Null}" SimulateClick="{x:Null}" ClickType="CLICK_SINGLE" Descriptor="[&quot;Target: CheckBox (232,59,14,14)&quot; +&#xD;&#xA;&quot;Anchor: Text 'todos' (249,61,29,11)&quot;]" DesignTimeCacheId="1c527524-8b36-4fb8-b351-7e2e2f3830e4" DesignTimeScaleFactor="1" DisplayName="CV Click - CheckBox" sap:VirtualizedContainerService.HintSize="400,219" sap2010:WorkflowViewState.IdRef="CvClickWithDescriptor_1" InformativeScreenshot="0e424ff3663414e0f1fdaec0e1c480b3" KeyModifiers="None" MouseButton="BTN_LEFT" NumberOfScrolls="2" ScrollDirection="None" Version="V6">
+                                        <p:CvClickWithDescriptor DelayBefore="{x:Null}" DelayMS="{x:Null}" DelayScreenshotAfterScroll="{x:Null}" SendWindowMessages="{x:Null}" SimulateClick="{x:Null}" ClickType="CLICK_SINGLE" Descriptor="[&quot;Target: CheckBox (232,59,14,14)&quot; +&#xA;&quot;Anchor: Text 'todos' (249,61,29,11)&quot;]" DesignTimeCacheId="1c527524-8b36-4fb8-b351-7e2e2f3830e4" DesignTimeScaleFactor="1" DisplayName="CV Click - CheckBox" sap:VirtualizedContainerService.HintSize="400,219" sap2010:WorkflowViewState.IdRef="CvClickWithDescriptor_1" InformativeScreenshot="0e424ff3663414e0f1fdaec0e1c480b3" KeyModifiers="None" MouseButton="BTN_LEFT" NumberOfScrolls="2" ScrollDirection="None" Version="V6">
                                           <p:CvClickWithDescriptor.CursorPosition>
                                             <ui:CursorPosition Position="Center">
                                               <ui:CursorPosition.OffsetX>
@@ -787,7 +787,7 @@
                                             </ui:Target>
                                           </p:CvClickWithDescriptor.Target>
                                         </p:CvClickWithDescriptor>
-                                        <p:CvClickWithDescriptor DelayBefore="{x:Null}" DelayMS="{x:Null}" DelayScreenshotAfterScroll="{x:Null}" SendWindowMessages="{x:Null}" SimulateClick="{x:Null}" ClickType="CLICK_SINGLE" Descriptor="[&quot;Target: CheckBox (86,318,14,14)&quot; +&#xD;&#xA;&quot;Anchor: Text 'Incluir Indirectos' (104,319,79,11)&quot;]" DesignTimeCacheId="1c527524-8b36-4fb8-b351-7e2e2f3830e4" DesignTimeScaleFactor="1" DisplayName="CV Click - CheckBox" sap:VirtualizedContainerService.HintSize="400,219" sap2010:WorkflowViewState.IdRef="CvClickWithDescriptor_2" InformativeScreenshot="669342d120bdd27728265f5e601f16bf" KeyModifiers="None" MouseButton="BTN_LEFT" NumberOfScrolls="2" ScrollDirection="None" Version="V6">
+                                        <p:CvClickWithDescriptor DelayBefore="{x:Null}" DelayMS="{x:Null}" DelayScreenshotAfterScroll="{x:Null}" SendWindowMessages="{x:Null}" SimulateClick="{x:Null}" ClickType="CLICK_SINGLE" Descriptor="[&quot;Target: CheckBox (86,318,14,14)&quot; +&#xA;&quot;Anchor: Text 'Incluir Indirectos' (104,319,79,11)&quot;]" DesignTimeCacheId="1c527524-8b36-4fb8-b351-7e2e2f3830e4" DesignTimeScaleFactor="1" DisplayName="CV Click - CheckBox" sap:VirtualizedContainerService.HintSize="400,219" sap2010:WorkflowViewState.IdRef="CvClickWithDescriptor_2" InformativeScreenshot="669342d120bdd27728265f5e601f16bf" KeyModifiers="None" MouseButton="BTN_LEFT" NumberOfScrolls="2" ScrollDirection="None" Version="V6">
                                           <p:CvClickWithDescriptor.CursorPosition>
                                             <ui:CursorPosition Position="Center">
                                               <ui:CursorPosition.OffsetX>
@@ -821,7 +821,7 @@
                                             </ui:Target>
                                           </p:CvClickWithDescriptor.Target>
                                         </p:CvClickWithDescriptor>
-                                        <p:CvClickWithDescriptor DelayBefore="{x:Null}" DelayMS="{x:Null}" DelayScreenshotAfterScroll="{x:Null}" SendWindowMessages="{x:Null}" SimulateClick="{x:Null}" ClickType="CLICK_SINGLE" Descriptor="[&quot;Target: CheckBox (86,343,14,14)&quot; +&#xD;&#xA;&quot;Anchor: Text 'Tarjeta por Hoja' (104,344,76,13)&quot;]" DesignTimeCacheId="1c527524-8b36-4fb8-b351-7e2e2f3830e4" DesignTimeScaleFactor="1" DisplayName="CV Click - CheckBox" sap:VirtualizedContainerService.HintSize="400,210" sap2010:WorkflowViewState.IdRef="CvClickWithDescriptor_4" InformativeScreenshot="142a122c4b17b8957f0a30a2fe8c165e" KeyModifiers="None" MouseButton="BTN_LEFT" NumberOfScrolls="2" ScrollDirection="None" Version="V6">
+                                        <p:CvClickWithDescriptor DelayBefore="{x:Null}" DelayMS="{x:Null}" DelayScreenshotAfterScroll="{x:Null}" SendWindowMessages="{x:Null}" SimulateClick="{x:Null}" ClickType="CLICK_SINGLE" Descriptor="[&quot;Target: CheckBox (86,343,14,14)&quot; +&#xA;&quot;Anchor: Text 'Tarjeta por Hoja' (104,344,76,13)&quot;]" DesignTimeCacheId="1c527524-8b36-4fb8-b351-7e2e2f3830e4" DesignTimeScaleFactor="1" DisplayName="CV Click - CheckBox" sap:VirtualizedContainerService.HintSize="400,210" sap2010:WorkflowViewState.IdRef="CvClickWithDescriptor_4" InformativeScreenshot="142a122c4b17b8957f0a30a2fe8c165e" KeyModifiers="None" MouseButton="BTN_LEFT" NumberOfScrolls="2" ScrollDirection="None" Version="V6">
                                           <p:CvClickWithDescriptor.CursorPosition>
                                             <ui:CursorPosition Position="Center">
                                               <ui:CursorPosition.OffsetX>
@@ -858,6 +858,9 @@
                                       </Sequence>
                                     </ActivityAction>
                                   </p:CVScope.Body>
+                                  <p:CVScope.DesignTimeCache>
+                                    <uc:CVCache CvUiElements="{x:Null}" OcrTexts="{x:Null}" DataSent="False" />
+                                  </p:CVScope.DesignTimeCache>
                                   <p:CVScope.DesignTimeCacheContainer>
                                     <uc:CvCacheContainer>
                                       <uc:CvCacheContainer.Caches>
@@ -1166,9 +1169,9 @@
                                   </sap:WorkflowViewStateService.ViewState>
                                 </Delay>
                                 <uix:NKeyboardShortcuts ActivateBefore="True" ClickBeforeMode="None" DisplayName="Keyboard Shortcuts" sap:VirtualizedContainerService.HintSize="1058,212" sap2010:WorkflowViewState.IdRef="NKeyboardShortcuts_31" Shortcuts="[d(hk)][k(f4)][u(hk)]" Version="V3" />
-                                <uix:NCheckState DisplayName="Comprobar estado de aplicación 'Opciones de Exportación'" sap:VirtualizedContainerService.HintSize="1058,2708" sap2010:WorkflowViewState.IdRef="NCheckState_12" ScopeIdentifier="8047849b-c372-4dab-b465-6a962d902927" Timeout="30" Version="V3">
+                                <uix:NCheckState DisplayName="Comprobar estado de aplicación 'Opciones de Exportación'" sap:VirtualizedContainerService.HintSize="1058,2703" sap2010:WorkflowViewState.IdRef="NCheckState_12" ScopeIdentifier="8047849b-c372-4dab-b465-6a962d902927" Timeout="30" Version="V3">
                                   <uix:NCheckState.IfExists>
-                                    <Sequence DisplayName="Aparece el destino" sap:VirtualizedContainerService.HintSize="554,2457" sap2010:WorkflowViewState.IdRef="Sequence_51">
+                                    <Sequence DisplayName="Aparece el destino" sap:VirtualizedContainerService.HintSize="554,2459" sap2010:WorkflowViewState.IdRef="Sequence_51">
                                       <Sequence.Variables>
                                         <Variable x:TypeArguments="x:Boolean" Name="bolExiste" />
                                       </Sequence.Variables>
@@ -1254,7 +1257,7 @@
                                           </ui:Target>
                                         </ui:UiElementExists.Target>
                                       </ui:UiElementExists>
-                                      <If Condition="[bolExiste]" sap:VirtualizedContainerService.HintSize="520,1217" sap2010:WorkflowViewState.IdRef="If_2">
+                                      <If Condition="[bolExiste]" sap:VirtualizedContainerService.HintSize="520,1219" sap2010:WorkflowViewState.IdRef="If_2">
                                         <If.Then>
                                           <Sequence DisplayName="Then" sap:VirtualizedContainerService.HintSize="518,1062" sap2010:WorkflowViewState.IdRef="Sequence_80">
                                             <sap:WorkflowViewStateService.ViewState>
@@ -1279,7 +1282,7 @@
                                                       <uix:NTypeInto.Target>
                                                         <uix:TargetAnchorable CvElementArea="72, 206, 290, 20" CvType="InputBox" DesignTimeRectangle="72, 206, 291, 20" DesignTimeScaleFactor="1" ElementType="InputBox" FriendlyName="'Edit'" FullSelectorArgument="&lt;wnd ctrlid='1152' /&gt;" FuzzySelectorArgument="&lt;wnd ctrlid='1152' /&gt;" Guid="313fe5bd-1f2a-4f39-b7c1-02fd356b4ad0" InformativeScreenshot="44117bb6e0bd881ca5b49111ca133eb1.png" IsResponsive="True" ScopeSelectorArgument="&lt;rdp app='mstsc.exe' cls='TscShellContainerClass' title='10.112.20.12 - Conexión a Escritorio remoto' /&gt;&lt;wnd app='sisun.exe' cls='#32770' title='Guardar Como' /&gt;" SearchSteps="Selector, FuzzySelector, CV" Version="V2" Visibility="Interactive">
                                                           <uix:TargetAnchorable.Anchors>
-                                                            <scg:List x:TypeArguments="uix:ITarget" Capacity="4">
+                                                            <scg:List x:TypeArguments="uix:ITarget" Capacity="1">
                                                               <uix:Target CvTextArea="8, 210, 41, 12" CvTextArgument="Nombre:" CvType="Text" DesignTimeRectangle="9, 210, 59, 13" ElementType="Text" FriendlyName="'No&amp;mbre'" FullSelectorArgument="&lt;wnd ctrlid='1090' title='No&amp;amp;mbre:' /&gt;" FuzzySelectorArgument="&lt;wnd ctrlid='1090' title='No&amp;amp;mbre:' check:text='No&amp;amp;mbre:' /&gt;" SearchSteps="Selector, FuzzySelector, CV" />
                                                             </scg:List>
                                                           </uix:TargetAnchorable.Anchors>
@@ -1343,11 +1346,6 @@
                                     </scg:Dictionary>
                                   </sap:WorkflowViewStateService.ViewState>
                                 </uix:NCheckState>
-                                <uix:NClick ActivateBefore="True" ClickType="Single" DisplayName="Click 'Cerrar'" sap:VirtualizedContainerService.HintSize="1058,183" sap2010:WorkflowViewState.IdRef="NClick_81" KeyModifiers="None" MouseButton="Left" ScopeIdentifier="b26c97df-2ce4-49e6-bf8e-318a91128d49" Version="V3">
-                                  <uix:NClick.Target>
-                                    <uix:TargetAnchorable DesignTimeRectangle="616, 89, 18, 18" DesignTimeScaleFactor="1" ElementType="Button" FriendlyName="'Cerrar'" FullSelectorArgument="&lt;wnd cls='FNWND*' title='Emisión Tarjetas Obra [W_SUN340]' /&gt;&lt;ctrl name='Cerrar' role='push button' /&gt;" FuzzySelectorArgument="&lt;wnd cls='FNWND*' title='Emisión Tarjetas Obra [W_SUN340]' /&gt;&lt;ctrl name='Cerrar' role='push button' automationid='' check:text='Cerrar' /&gt;" Guid="20a47f59-a55f-4c9c-8586-1aa7a8cc5696" InformativeScreenshot="73a8c287ac09d1bc19fd257dccde2f17.png" ScopeSelectorArgument="&lt;rdp app='mstsc.exe' cls='TscShellContainerClass' title='10.112.20.12 - Conexión a Escritorio remoto' /&gt;&lt;wnd app='sisun.exe' cls='FNWND*' title='Sistema de Precios Unitarios           TRIO SOPORTE EMPRESARIAL *' /&gt;" SearchSteps="Selector, FuzzySelector" Version="V2" Visibility="Interactive" />
-                                  </uix:NClick.Target>
-                                </uix:NClick>
                               </Sequence>
                             </ActivityAction>
                           </uix:NApplicationCard.Body>
@@ -1355,6 +1353,329 @@
                             <uix:TargetApp Area="1922, 71, 634, 457" FilePath="E:\EnkontrolV9\Aplicaciones_V9\Precios Unitarios\sisun.exe" IconBase64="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" InformativeScreenshot="594157c9b810c31221a704b1e7351549.png" Selector="&lt;rdp app='mstsc.exe' cls='TscShellContainerClass' title='10.112.20.12 - Conexión a Escritorio remoto' /&gt;&lt;wnd app='sisun.exe' cls='FNWND*' title='Sistema de Precios Unitarios           TRIO SOPORTE EMPRESARIAL *' /&gt;&lt;wnd cls='FNWND*' title='Emisión Tarjetas Obra [W_SUN340]' /&gt;" Title="Sistema de Precios Unitarios           TRIO SOPORTE EMPRESARIAL *" />
                           </uix:NApplicationCard.TargetApp>
                         </uix:NApplicationCard>
+                        <p:CVScope ContinueOnError="{x:Null}" DelayBefore="{x:Null}" ScopeId="{x:Null}" Server="{x:Null}" CvMethod="ElementDetection, OCR" DesignTimeCacheId="2f0c54c4-6885-4324-8395-4a6046dc2f2b" DisplayName="CV Screen Scope 'FNWND3115'" sap:VirtualizedContainerService.HintSize="1126,551" sap2010:WorkflowViewState.IdRef="CVScope_3" SendOnPremData="False" Version="V6">
+                          <p:CVScope.Body>
+                            <ActivityAction x:TypeArguments="x:Object">
+                              <ActivityAction.Argument>
+                                <DelegateInArgument x:TypeArguments="x:Object" Name="CVSessionData" />
+                              </ActivityAction.Argument>
+                              <Sequence DisplayName="Do" sap2010:WorkflowViewState.IdRef="Sequence_91">
+                                <p:CvClickWithDescriptor DelayBefore="{x:Null}" DelayMS="{x:Null}" DelayScreenshotAfterScroll="{x:Null}" SendWindowMessages="{x:Null}" SimulateClick="{x:Null}" ClickType="CLICK_SINGLE" Descriptor="[&quot;Target: CloseButton (605,9,20,19)&quot; +&#xD;&#xA;&quot;Anchor: Text 'Emision Tarjetas Obra [W_SUN340]' (179,11,232,17)&quot;]" DesignTimeCacheId="2f0c54c4-6885-4324-8395-4a6046dc2f2b" DesignTimeScaleFactor="1" DisplayName="CV Click - CloseButton" sap:VirtualizedContainerService.HintSize="400,210" sap2010:WorkflowViewState.IdRef="CvClickWithDescriptor_5" InformativeScreenshot="4e9f591cb228450d1ff726f85a5027f4" KeyModifiers="None" MouseButton="BTN_LEFT" NumberOfScrolls="2" ScrollDirection="None" Version="V6">
+                                  <p:CvClickWithDescriptor.CursorPosition>
+                                    <ui:CursorPosition Position="Center">
+                                      <ui:CursorPosition.OffsetX>
+                                        <InArgument x:TypeArguments="x:Int32" />
+                                      </ui:CursorPosition.OffsetX>
+                                      <ui:CursorPosition.OffsetY>
+                                        <InArgument x:TypeArguments="x:Int32" />
+                                      </ui:CursorPosition.OffsetY>
+                                    </ui:CursorPosition>
+                                  </p:CvClickWithDescriptor.CursorPosition>
+                                  <p:CvClickWithDescriptor.DesignTimeDescriptor>
+                                    <uc:CvDescriptor Id="3910da03-b45b-4417-9ee9-4009e1933ea1">
+                                      <uc:CvDescriptor.Anchors>
+                                        <x:Array Type="uc:CvElementDescriptor">
+                                          <uc:CvElementDescriptor CellExtraInfo="{x:Null}" DesignTimeArea="179, 11, 232, 17" ElementType="Text" Text="Emision Tarjetas Obra [W_SUN340]" />
+                                        </x:Array>
+                                      </uc:CvDescriptor.Anchors>
+                                      <uc:CvDescriptor.Target>
+                                        <uc:CvElementDescriptor CellExtraInfo="{x:Null}" DesignTimeArea="605, 9, 20, 19" ElementType="CloseButton" />
+                                      </uc:CvDescriptor.Target>
+                                    </uc:CvDescriptor>
+                                  </p:CvClickWithDescriptor.DesignTimeDescriptor>
+                                  <p:CvClickWithDescriptor.Target>
+                                    <ui:Target ClippingRegion="{x:Null}" Element="{x:Null}" Selector="{x:Null}" Id="42ce1299-8d1c-4c63-b873-d0cb201e5775">
+                                      <ui:Target.TimeoutMS>
+                                        <InArgument x:TypeArguments="x:Int32" />
+                                      </ui:Target.TimeoutMS>
+                                      <ui:Target.WaitForReady>
+                                        <InArgument x:TypeArguments="ui:WaitForReady" />
+                                      </ui:Target.WaitForReady>
+                                    </ui:Target>
+                                  </p:CvClickWithDescriptor.Target>
+                                </p:CvClickWithDescriptor>
+                              </Sequence>
+                            </ActivityAction>
+                          </p:CVScope.Body>
+                          <p:CVScope.DesignTimeCacheContainer>
+                            <uc:CvCacheContainer>
+                              <uc:CvCacheContainer.Caches>
+                                <scg:List x:TypeArguments="uc:CVCache" Capacity="1">
+                                  <uc:CVCache DataSent="False" DisplayName="Screen CV Click - 'Emision Tar (Main)" Id="2f0c54c4-6885-4324-8395-4a6046dc2f2b" InformativeScreenshot="8152fb4add588df9cda0b632cd52ad70" LogicalPosition="1922, 71" OcrText="Emision Tarjetas Obra [W_SUN340] _ X ^ TRIO SOPORTE EMPRESARIAL S.A. DE C.V. Emision Tarjetas Obra Obra (D48) QUINTAS NAMARRA EDIFICACION DE 28 VIVIENDAS Fecha: 12/Sep/2025 Fecha Registro: 03/05/2023 19:10:43 Tabulador: UNICO Tarjeta Descripcion Unidad 01-01-001 TRAZO Y NIVELACION DE TERRENO. INCLUYE: MATERIAL, MANO DE OBRA, EQUIPO Y M2 HERRAMIENTA. Incluir Elementos Incluir Porcentaje : Sobre Costo Directo Incluir Indirectos Sobre Tipo Tarjeta por Hoja Incluir importe con letra v &lt; &gt;" Position="1922, 71" ScreenshotGuid="78ef5816-dd79-4f5b-a51b-e012cd272c4b" ServerVersion="0">
+                                    <uc:CVCache.CvAnchorRelations>
+                                      <scg:List x:TypeArguments="uc:AnchorRelationInfo" Capacity="16">
+                                        <uc:AnchorRelationInfo IsTargetText="False" Target="10">
+                                          <uc:AnchorRelationInfo.Anchors>
+                                            <x:Array Type="x:Int32">
+                                              <x:Int32>55</x:Int32>
+                                              <x:Int32>56</x:Int32>
+                                              <x:Int32>57</x:Int32>
+                                            </x:Array>
+                                          </uc:AnchorRelationInfo.Anchors>
+                                        </uc:AnchorRelationInfo>
+                                        <uc:AnchorRelationInfo IsTargetText="False" Target="9">
+                                          <uc:AnchorRelationInfo.Anchors>
+                                            <x:Array Type="x:Int32">
+                                              <x:Int32>60</x:Int32>
+                                              <x:Int32>61</x:Int32>
+                                            </x:Array>
+                                          </uc:AnchorRelationInfo.Anchors>
+                                        </uc:AnchorRelationInfo>
+                                        <uc:AnchorRelationInfo IsTargetText="True" Target="31">
+                                          <uc:AnchorRelationInfo.Anchors>
+                                            <x:Array Type="x:Int32">
+                                              <x:Int32>30</x:Int32>
+                                            </x:Array>
+                                          </uc:AnchorRelationInfo.Anchors>
+                                        </uc:AnchorRelationInfo>
+                                        <uc:AnchorRelationInfo IsTargetText="True" Target="42">
+                                          <uc:AnchorRelationInfo.Anchors>
+                                            <x:Array Type="x:Int32">
+                                              <x:Int32>41</x:Int32>
+                                            </x:Array>
+                                          </uc:AnchorRelationInfo.Anchors>
+                                        </uc:AnchorRelationInfo>
+                                        <uc:AnchorRelationInfo IsTargetText="True" Target="29">
+                                          <uc:AnchorRelationInfo.Anchors>
+                                            <x:Array Type="x:Int32">
+                                              <x:Int32>26</x:Int32>
+                                              <x:Int32>27</x:Int32>
+                                            </x:Array>
+                                          </uc:AnchorRelationInfo.Anchors>
+                                        </uc:AnchorRelationInfo>
+                                        <uc:AnchorRelationInfo IsTargetText="False" Target="5">
+                                          <uc:AnchorRelationInfo.Anchors>
+                                            <x:Array Type="x:Int32">
+                                              <x:Int32>58</x:Int32>
+                                              <x:Int32>59</x:Int32>
+                                            </x:Array>
+                                          </uc:AnchorRelationInfo.Anchors>
+                                        </uc:AnchorRelationInfo>
+                                        <uc:AnchorRelationInfo IsTargetText="False" Target="8">
+                                          <uc:AnchorRelationInfo.Anchors>
+                                            <x:Array Type="x:Int32">
+                                              <x:Int32>65</x:Int32>
+                                              <x:Int32>66</x:Int32>
+                                              <x:Int32>67</x:Int32>
+                                              <x:Int32>68</x:Int32>
+                                            </x:Array>
+                                          </uc:AnchorRelationInfo.Anchors>
+                                        </uc:AnchorRelationInfo>
+                                        <uc:AnchorRelationInfo IsTargetText="False" Target="11">
+                                          <uc:AnchorRelationInfo.Anchors>
+                                            <x:Array Type="x:Int32">
+                                              <x:Int32>50</x:Int32>
+                                              <x:Int32>51</x:Int32>
+                                            </x:Array>
+                                          </uc:AnchorRelationInfo.Anchors>
+                                        </uc:AnchorRelationInfo>
+                                        <uc:AnchorRelationInfo IsTargetText="False" Target="3">
+                                          <uc:AnchorRelationInfo.Anchors>
+                                            <x:Array Type="x:Int32">
+                                              <x:Int32>62</x:Int32>
+                                              <x:Int32>63</x:Int32>
+                                              <x:Int32>64</x:Int32>
+                                            </x:Array>
+                                          </uc:AnchorRelationInfo.Anchors>
+                                        </uc:AnchorRelationInfo>
+                                      </scg:List>
+                                    </uc:CVCache.CvAnchorRelations>
+                                    <uc:CVCache.CvTables>
+                                      <x:Array Type="uc:CvTableInfo">
+                                        <uc:CvTableInfo>
+                                          <uc:CvTableInfo.Columns>
+                                            <x:Array Type="x:Int32">
+                                              <x:Int32>35</x:Int32>
+                                              <x:Int32>112</x:Int32>
+                                              <x:Int32>558</x:Int32>
+                                              <x:Int32>608</x:Int32>
+                                            </x:Array>
+                                          </uc:CvTableInfo.Columns>
+                                          <uc:CvTableInfo.Rows>
+                                            <x:Array Type="x:Int32">
+                                              <x:Int32>152</x:Int32>
+                                              <x:Int32>170</x:Int32>
+                                              <x:Int32>186</x:Int32>
+                                              <x:Int32>199</x:Int32>
+                                            </x:Array>
+                                          </uc:CvTableInfo.Rows>
+                                        </uc:CvTableInfo>
+                                        <uc:CvTableInfo>
+                                          <uc:CvTableInfo.Columns>
+                                            <x:Array Type="x:Int32">
+                                              <x:Int32>77</x:Int32>
+                                              <x:Int32>79</x:Int32>
+                                              <x:Int32>101</x:Int32>
+                                              <x:Int32>385</x:Int32>
+                                              <x:Int32>408</x:Int32>
+                                              <x:Int32>588</x:Int32>
+                                            </x:Array>
+                                          </uc:CvTableInfo.Columns>
+                                          <uc:CvTableInfo.Rows>
+                                            <x:Array Type="x:Int32">
+                                              <x:Int32>281</x:Int32>
+                                              <x:Int32>307</x:Int32>
+                                              <x:Int32>333</x:Int32>
+                                              <x:Int32>360</x:Int32>
+                                              <x:Int32>384</x:Int32>
+                                            </x:Array>
+                                          </uc:CvTableInfo.Rows>
+                                        </uc:CvTableInfo>
+                                      </x:Array>
+                                    </uc:CVCache.CvTables>
+                                    <uc:CVCache.CvUiElements>
+                                      <scg:List x:TypeArguments="uc:CvElementInfo" Capacity="64">
+                                        <uc:CvElementInfo Category="MinimizeButton" Region="565, 9, 20, 20" />
+                                        <uc:CvElementInfo Category="MaximizeButton" Region="585, 9, 20, 20" />
+                                        <uc:CvElementInfo Category="ArrowButton" Region="11, 430, 19, 19" />
+                                        <uc:CvElementInfo Category="CheckBox" Region="86, 343, 14, 14" />
+                                        <uc:CvElementInfo Category="ArrowButton" Region="589, 431, 18, 18" />
+                                        <uc:CvElementInfo Category="CheckBox" Region="86, 318, 14, 14" />
+                                        <uc:CvElementInfo Category="ArrowButton" Region="606, 35, 19, 20" />
+                                        <uc:CvElementInfo Category="ArrowButton" Region="607, 414, 19, 18" />
+                                        <uc:CvElementInfo Category="CheckBox" Region="86, 368, 14, 14" />
+                                        <uc:CvElementInfo Category="CheckBox" Region="393, 318, 14, 14" />
+                                        <uc:CvElementInfo Category="CheckBox" Region="393, 293, 14, 14" />
+                                        <uc:CvElementInfo Category="CheckBox" Region="86, 293, 14, 14" />
+                                        <uc:CvElementInfo Category="CloseButton" Region="605, 9, 20, 19" />
+                                        <uc:CvElementInfo Category="Icon" Region="6, 10, 22, 18" />
+                                        <uc:CvElementInfo Category="Cell" Region="35, 152, 77, 18" />
+                                        <uc:CvElementInfo Category="Cell" Region="35, 170, 77, 16" />
+                                        <uc:CvElementInfo Category="Cell" Region="35, 186, 77, 13" />
+                                        <uc:CvElementInfo Category="Cell" Region="112, 152, 446, 18" />
+                                        <uc:CvElementInfo Category="Cell" Region="112, 170, 446, 16" />
+                                        <uc:CvElementInfo Category="Cell" Region="112, 186, 446, 13" />
+                                        <uc:CvElementInfo Category="Cell" Region="558, 152, 50, 18" />
+                                        <uc:CvElementInfo Category="Cell" Region="558, 170, 50, 16" />
+                                        <uc:CvElementInfo Category="Cell" Region="558, 186, 50, 13" />
+                                        <uc:CvElementInfo Category="Cell" Region="77, 281, 2, 26" />
+                                        <uc:CvElementInfo Category="Cell" Region="77, 307, 2, 26" />
+                                        <uc:CvElementInfo Category="Cell" Region="77, 333, 2, 27" />
+                                        <uc:CvElementInfo Category="Cell" Region="77, 360, 2, 24" />
+                                        <uc:CvElementInfo Category="Cell" Region="79, 281, 22, 26" />
+                                        <uc:CvElementInfo Category="Cell" Region="79, 307, 22, 26" />
+                                        <uc:CvElementInfo Category="Cell" Region="79, 333, 22, 27" />
+                                        <uc:CvElementInfo Category="Cell" Region="79, 360, 22, 24" />
+                                        <uc:CvElementInfo Category="Cell" Region="101, 281, 284, 26" />
+                                        <uc:CvElementInfo Category="Cell" Region="101, 307, 284, 26" />
+                                        <uc:CvElementInfo Category="Cell" Region="101, 333, 284, 27" />
+                                        <uc:CvElementInfo Category="Cell" Region="101, 360, 284, 24" />
+                                        <uc:CvElementInfo Category="Cell" Region="385, 281, 23, 26" />
+                                        <uc:CvElementInfo Category="Cell" Region="385, 307, 23, 26" />
+                                        <uc:CvElementInfo Category="Cell" Region="385, 333, 23, 27" />
+                                        <uc:CvElementInfo Category="Cell" Region="385, 360, 23, 24" />
+                                        <uc:CvElementInfo Category="Cell" Region="408, 281, 180, 26" />
+                                        <uc:CvElementInfo Category="Cell" Region="408, 307, 180, 26" />
+                                        <uc:CvElementInfo Category="Cell" Region="408, 333, 180, 27" />
+                                        <uc:CvElementInfo Category="Cell" Region="408, 360, 180, 24" />
+                                        <uc:CvElementInfo Category="Button" Confidence="Runtime" Region="37, 133, 76, 22" />
+                                        <uc:CvElementInfo Category="Button" Confidence="Runtime" Region="36, 153, 81, 20" />
+                                        <uc:CvElementInfo Category="InputBox" Confidence="Runtime" Region="39, 136, 74, 18" />
+                                        <uc:CvElementInfo Category="CloseButton" Confidence="Runtime" Region="7, 10, 21, 17" />
+                                        <uc:CvElementInfo Category="Icon" Confidence="Runtime" Region="248, 433, 16, 13" />
+                                        <uc:CvElementInfo Category="Icon" Confidence="Runtime" Region="390, 314, 19, 18" />
+                                      </scg:List>
+                                    </uc:CVCache.CvUiElements>
+                                    <uc:CVCache.OcrTexts>
+                                      <scg:List x:TypeArguments="uc:OcrTextInfo" Capacity="72">
+                                        <uc:OcrTextInfo Region="179, 12, 53, 14" Text="Emision" />
+                                        <uc:OcrTextInfo Region="234, 12, 55, 17" Text="Tarjetas" />
+                                        <uc:OcrTextInfo Region="291, 12, 34, 14" Text="Obra" />
+                                        <uc:OcrTextInfo Region="328, 11, 83, 17" Text="[W_SUN340]" />
+                                        <uc:OcrTextInfo Region="568, 11, 12, 12" Text="_" />
+                                        <uc:OcrTextInfo Region="608, 13, 12, 10" Text="X" />
+                                        <uc:OcrTextInfo Region="610, 41, 10, 8" Text="^" />
+                                        <uc:OcrTextInfo Region="263, 68, 27, 11" Text="TRIO" />
+                                        <uc:OcrTextInfo Region="292, 68, 51, 11" Text="SOPORTE" />
+                                        <uc:OcrTextInfo Region="344, 68, 79, 11" Text="EMPRESARIAL" />
+                                        <uc:OcrTextInfo Region="424, 68, 22, 11" Text="S.A." />
+                                        <uc:OcrTextInfo Region="448, 68, 15, 11" Text="DE" />
+                                        <uc:OcrTextInfo Region="464, 68, 23, 11" Text="C.V." />
+                                        <uc:OcrTextInfo Region="325, 88, 37, 11" Text="Emision" />
+                                        <uc:OcrTextInfo Region="364, 89, 36, 12" Text="Tarjetas" />
+                                        <uc:OcrTextInfo Region="401, 89, 23, 10" Text="Obra" />
+                                        <uc:OcrTextInfo Region="232, 105, 22, 10" Text="Obra" />
+                                        <uc:OcrTextInfo Region="256, 105, 24, 12" Text="(D48)" />
+                                        <uc:OcrTextInfo Region="282, 105, 41, 10" Text="QUINTAS" />
+                                        <uc:OcrTextInfo Region="324, 105, 46, 10" Text="NAMARRA" />
+                                        <uc:OcrTextInfo Region="371, 104, 64, 11" Text="EDIFICACION" />
+                                        <uc:OcrTextInfo Region="436, 105, 14, 10" Text="DE" />
+                                        <uc:OcrTextInfo Region="451, 105, 13, 10" Text="28" />
+                                        <uc:OcrTextInfo Region="464, 105, 52, 10" Text="VIVIENDAS" />
+                                        <uc:OcrTextInfo Region="142, 122, 30, 10" Text="Fecha:" />
+                                        <uc:OcrTextInfo Region="174, 122, 54, 12" Text="12/Sep/2025" />
+                                        <uc:OcrTextInfo Region="42, 138, 27, 10" Text="Fecha" />
+                                        <uc:OcrTextInfo Region="71, 138, 39, 12" Text="Registro:" />
+                                        <uc:OcrTextInfo Region="113, 137, 47, 10" Text="03/05/2023" />
+                                        <uc:OcrTextInfo Region="162, 137, 37, 10" Text="19:10:43" />
+                                        <uc:OcrTextInfo Region="311, 134, 49, 10" Text="Tabulador:" />
+                                        <uc:OcrTextInfo Region="365, 134, 32, 10" Text="UNICO" />
+                                        <uc:OcrTextInfo Region="64, 157, 30, 12" Text="Tarjeta" />
+                                        <uc:OcrTextInfo Region="128, 157, 51, 12" Text="Descripcion" />
+                                        <uc:OcrTextInfo Region="559, 157, 31, 10" Text="Unidad" />
+                                        <uc:OcrTextInfo Region="53, 176, 43, 10" Text="01-01-001" />
+                                        <uc:OcrTextInfo Region="105, 176, 34, 10" Text="TRAZO" />
+                                        <uc:OcrTextInfo Region="140, 176, 8, 9" Text="Y" />
+                                        <uc:OcrTextInfo Region="149, 176, 59, 10" Text="NIVELACION" />
+                                        <uc:OcrTextInfo Region="210, 176, 14, 10" Text="DE" />
+                                        <uc:OcrTextInfo Region="225, 176, 49, 10" Text="TERRENO." />
+                                        <uc:OcrTextInfo Region="277, 176, 45, 10" Text="INCLUYE:" />
+                                        <uc:OcrTextInfo Region="325, 176, 49, 11" Text="MATERIAL," />
+                                        <uc:OcrTextInfo Region="376, 176, 28, 10" Text="MANO" />
+                                        <uc:OcrTextInfo Region="406, 176, 14, 10" Text="DE" />
+                                        <uc:OcrTextInfo Region="421, 176, 31, 11" Text="OBRA," />
+                                        <uc:OcrTextInfo Region="454, 176, 38, 10" Text="EQUIPO" />
+                                        <uc:OcrTextInfo Region="492, 176, 9, 10" Text="Y" />
+                                        <uc:OcrTextInfo Region="566, 176, 14, 10" Text="M2" />
+                                        <uc:OcrTextInfo Region="105, 186, 72, 11" Text="HERRAMIENTA." />
+                                        <uc:OcrTextInfo Region="104, 294, 30, 11" Text="Incluir" />
+                                        <uc:OcrTextInfo Region="135, 294, 50, 11" Text="Elementos" />
+                                        <uc:OcrTextInfo Region="298, 294, 30, 11" Text="Incluir" />
+                                        <uc:OcrTextInfo Region="329, 294, 53, 13" Text="Porcentaje" />
+                                        <uc:OcrTextInfo Region="383, 296, 4, 9" Text=":" />
+                                        <uc:OcrTextInfo Region="411, 294, 30, 11" Text="Sobre" />
+                                        <uc:OcrTextInfo Region="443, 294, 29, 11" Text="Costo" />
+                                        <uc:OcrTextInfo Region="474, 294, 35, 11" Text="Directo" />
+                                        <uc:OcrTextInfo Region="104, 319, 30, 11" Text="Incluir" />
+                                        <uc:OcrTextInfo Region="135, 319, 48, 11" Text="Indirectos" />
+                                        <uc:OcrTextInfo Region="411, 319, 30, 11" Text="Sobre" />
+                                        <uc:OcrTextInfo Region="442, 319, 22, 12" Text="Tipo" />
+                                        <uc:OcrTextInfo Region="104, 344, 33, 13" Text="Tarjeta" />
+                                        <uc:OcrTextInfo Region="139, 346, 18, 11" Text="por" />
+                                        <uc:OcrTextInfo Region="158, 344, 23, 13" Text="Hoja" />
+                                        <uc:OcrTextInfo Region="104, 369, 30, 11" Text="Incluir" />
+                                        <uc:OcrTextInfo Region="135, 369, 36, 13" Text="importe" />
+                                        <uc:OcrTextInfo Region="173, 371, 19, 9" Text="con" />
+                                        <uc:OcrTextInfo Region="194, 369, 22, 11" Text="letra" />
+                                        <uc:OcrTextInfo Region="610, 418, 10, 7" Text="v" />
+                                        <uc:OcrTextInfo Region="15, 434, 9, 10" Text="&lt;" />
+                                        <uc:OcrTextInfo Region="594, 434, 8, 10" Text="&gt;" />
+                                      </scg:List>
+                                    </uc:CVCache.OcrTexts>
+                                  </uc:CVCache>
+                                </scg:List>
+                              </uc:CvCacheContainer.Caches>
+                            </uc:CvCacheContainer>
+                          </p:CVScope.DesignTimeCacheContainer>
+                          <p:CVScope.OCREngine>
+                            <ActivityFunc x:TypeArguments="sd:Image, scg:IEnumerable(scg:KeyValuePair(sd1:Rectangle, x:String))">
+                              <ActivityFunc.Argument>
+                                <DelegateInArgument x:TypeArguments="sd:Image" Name="Image" />
+                              </ActivityFunc.Argument>
+                              <p1:UiPathScreenOCR ApiKey="{x:Null}" Endpoint="{x:Null}" Output="{x:Null}" PredictionId="{x:Null}" Text="{x:Null}" UseLocalServer="{x:Null}" ComputeSkewAngle="False" ExtractWords="True" sap:VirtualizedContainerService.HintSize="400,25" sap2010:WorkflowViewState.IdRef="UiPathScreenOCR_3" Image="[Image]" Language="en" NoopExecution="False" Profile="Screen" Scale="1" Timeout="100000" />
+                            </ActivityFunc>
+                          </p:CVScope.OCREngine>
+                          <p:CVScope.Target>
+                            <ui:Target ClippingRegion="{x:Null}" Element="{x:Null}" Id="a57c5617-c65d-46de-aed5-7356249fe9df" InformativeScreenshot="de1717655ba702fec5687b47003c199e" Selector="&lt;wnd cls='FNWND*' title='Emisión Tarjetas Obra [W_SUN340]' /&gt;" WaitForReady="INTERACTIVE">
+                              <ui:Target.TimeoutMS>
+                                <InArgument x:TypeArguments="x:Int32" />
+                              </ui:Target.TimeoutMS>
+                            </ui:Target>
+                          </p:CVScope.Target>
+                          <p:CVScope.UseLocalServer>
+                            <InArgument x:TypeArguments="x:Boolean" />
+                          </p:CVScope.UseLocalServer>
+                        </p:CVScope>
                       </Sequence>
                       <Sequence DisplayName="Obtener Presupuesto" sap:VirtualizedContainerService.HintSize="520,3252" sap2010:WorkflowViewState.IdRef="Sequence_83">
                         <Sequence.Variables>
