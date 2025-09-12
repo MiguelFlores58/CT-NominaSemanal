@@ -150,7 +150,7 @@
       <x:Boolean x:Key="ShouldExpandAll">True</x:Boolean>
     </scg:Dictionary>
   </sap:WorkflowViewStateService.ViewState>
-  <Sequence sap:VirtualizedContainerService.HintSize="1268,4301" sap2010:WorkflowViewState.IdRef="Sequence_32">
+  <Sequence sap:VirtualizedContainerService.HintSize="1236,4341" sap2010:WorkflowViewState.IdRef="Sequence_32">
     <Sequence.Variables>
       <Variable x:TypeArguments="x:String" Name="strGoogleID" />
       <Variable x:TypeArguments="x:String" Name="vPathArchivos" />
@@ -330,7 +330,7 @@
                             <x:Boolean x:Key="IsExpanded">True</x:Boolean>
                           </scg:Dictionary>
                         </sap:WorkflowViewStateService.ViewState>
-                        <WriteLine DisplayName="Write Line" sap:VirtualizedContainerService.HintSize="416,123" sap2010:WorkflowViewState.IdRef="WriteLine_5" Text="[&quot;Tarjeta: &quot; + strTarjeta + &quot;Descrip: &quot; + strDescripTarjeta + &quot;0:&quot; + CurrentRow(0).ToString() + &quot;1:&quot; +  CurrentRow(1).ToString() + &quot;2:&quot; + CurrentRow(2).ToString() + &quot;3:&quot; + CurrentRow(3).ToString() +&quot;4:&quot; + CurrentRow(4).ToString() + &quot;5:&quot; + CurrentRow(5).ToString() +&quot;6:&quot; + CurrentRow(6).ToString() +  &quot;7: &quot; + CurrentRow(7).ToString() +&#xD;&#xA;&quot;8:&quot; + CurrentRow(8).ToString() +  &quot;9:&quot; +  CurrentRow(9).ToString() + &quot;10:&quot; + CurrentRow(10).ToString() + &quot;11:&quot; + CurrentRow(11).ToString() + &quot;12:&quot; + CurrentRow(12).ToString() + &quot; 13:&quot; + CurrentRow(13).ToString() + &quot; 14:&quot; + CurrentRow(14).ToString() + &quot;15: &quot; + CurrentRow(15).ToString()]" />
+                        <WriteLine DisplayName="Write Line" sap:VirtualizedContainerService.HintSize="416,123" sap2010:WorkflowViewState.IdRef="WriteLine_5" Text="[&quot;Tarjeta: &quot; + strTarjeta + &quot;Descrip: &quot; + strDescripTarjeta + &quot;0:&quot; + CurrentRow(0).ToString() + &quot;1:&quot; +  CurrentRow(1).ToString() + &quot;2:&quot; + CurrentRow(2).ToString() + &quot;3:&quot; + CurrentRow(3).ToString() +&quot;4:&quot; + CurrentRow(4).ToString() + &quot;5:&quot; + CurrentRow(5).ToString() +&quot;6:&quot; + CurrentRow(6).ToString() +  &quot;7: &quot; + CurrentRow(7).ToString() +&#xA;&quot;8:&quot; + CurrentRow(8).ToString() +  &quot;9:&quot; +  CurrentRow(9).ToString() + &quot;10:&quot; + CurrentRow(10).ToString() + &quot;11:&quot; + CurrentRow(11).ToString() + &quot;12:&quot; + CurrentRow(12).ToString() + &quot; 13:&quot; + CurrentRow(13).ToString() + &quot; 14:&quot; + CurrentRow(14).ToString() + &quot;15: &quot; + CurrentRow(15).ToString()]" />
                         <ui:AddDataRow DataRow="{x:Null}" ArrayRow="[New Object() {strTarjeta, strDescripTarjeta, Math.Round(vTotalTarjeta, 2)}]" DataTable="[dtBasicosMO]" DisplayName="Add Data Row" sap:VirtualizedContainerService.HintSize="416,212" sap2010:WorkflowViewState.IdRef="AddDataRow_2" />
                       </Sequence>
                     </If.Then>
@@ -532,7 +532,7 @@
         <InArgument x:TypeArguments="x:String">1zr77uUrpgW1RjjnnSjYwdQYovvSF3CWHpG6_uaiHKB4</InArgument>
       </Assign.Value>
     </Assign>
-    <ugas:GoogleSheetsApplicationScope ConnectionAccountName="{x:Null}" ConnectionId="{x:Null}" ContinueOnError="{x:Null}" FileId="{x:Null}" Filename="{x:Null}" ParentFolderId="{x:Null}" ParentFolderPath="{x:Null}" SpreadsheetName="{x:Null}" Timeout="{x:Null}" Account="robotcasast@gmail.com" Action="UseExisting" Connector="uipath-google-sheets" DisplayName="Use Google Spreadsheet" sap:VirtualizedContainerService.HintSize="542,624" sap2010:WorkflowViewState.IdRef="GoogleSheetsApplicationScope_2" Mode="EnterId" SpreadsheetId="[strGoogleID]" UseConnectionService="False" UserEmail="robotcasast@gmail.com">
+    <ugas:GoogleSheetsApplicationScope ConnectionAccountName="{x:Null}" ConnectionId="{x:Null}" ContinueOnError="{x:Null}" FileId="{x:Null}" Filename="{x:Null}" ParentFolderId="{x:Null}" ParentFolderPath="{x:Null}" SpreadsheetName="{x:Null}" Timeout="{x:Null}" Account="robotcasast@gmail.com" Action="UseExisting" Connector="uipath-google-sheets" DisplayName="Use Google Spreadsheet" sap:VirtualizedContainerService.HintSize="542,664" sap2010:WorkflowViewState.IdRef="GoogleSheetsApplicationScope_2" Mode="EnterId" SpreadsheetId="[strGoogleID]" UseConnectionService="False" UserEmail="robotcasast@gmail.com">
       <ugas:GoogleSheetsApplicationScope.Body>
         <ActivityAction x:TypeArguments="ugas:IGoogleSheetTarget">
           <ActivityAction.Argument>
