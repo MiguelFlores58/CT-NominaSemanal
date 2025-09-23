@@ -1,0 +1,120 @@
+{
+  "$schema": "https://cloud.uipath.com/draft/2024-12/entry-point",
+  "entryPoints": [
+    {
+      "filePath": "CT-010 Proceso Nomina.xaml",
+      "uniqueId": "c1216808-922e-448e-8d10-2b4964345c4e",
+      "type": "process",
+      "input": {
+        "type": "object",
+        "properties": {
+          "dVariable": {
+            "type": "object",
+            "additionalProperties": {
+              "type": "string"
+            }
+          },
+          "vClaveProyecto": {
+            "type": "string"
+          },
+          "vPorcentaje": {
+            "type": "number",
+            "minimum": -1.7976931348623157E+308,
+            "maximum": 1.7976931348623157E+308
+          }
+        },
+        "required": []
+      }
+    },
+    {
+      "filePath": "CT-010-001 Obtener informacion.xaml",
+      "uniqueId": "080fb7c0-b31d-49c3-b892-93f6fc11ad05",
+      "type": "process",
+      "input": {
+        "type": "object",
+        "properties": {
+          "dVariable": {
+            "type": "object",
+            "additionalProperties": {
+              "type": "string"
+            }
+          },
+          "vClaveProyecto": {
+            "type": "string"
+          },
+          "vPorcentaje": {
+            "type": "number",
+            "minimum": -1.7976931348623157E+308,
+            "maximum": 1.7976931348623157E+308
+          }
+        },
+        "required": []
+      }
+    },
+    {
+      "filePath": "CT-010-002.xaml",
+      "uniqueId": "3a29db8d-21ed-496f-bb80-88e362e7d4eb",
+      "type": "process",
+      "input": {
+        "type": "object",
+        "properties": {
+          "dVariable": {
+            "type": "object",
+            "additionalProperties": {
+              "type": "string"
+            }
+          },
+          "vClaveProyecto": {
+            "type": "string"
+          },
+          "vPorcentaje": {
+            "type": "number",
+            "minimum": -1.7976931348623157E+308,
+            "maximum": 1.7976931348623157E+308
+          }
+        },
+        "required": []
+      }
+    },
+    {
+      "filePath": "CT-010-003.xaml",
+      "uniqueId": "f5c45da7-d4a6-47d9-9626-61a7a10a13a3",
+      "type": "process",
+      "input": {
+        "type": "object",
+        "properties": {
+          "dVariable": {
+            "type": "object",
+            "additionalProperties": {
+              "type": "string"
+            }
+          },
+          "vClaveProyecto": {
+            "type": "string"
+          }
+        },
+        "required": []
+      }
+    },
+    {
+      "filePath": "CT-010.004.xaml",
+      "uniqueId": "2873c0e0-4737-4756-8d2d-ed9e1f37ecda",
+      "type": "process",
+      "input": {
+        "type": "object",
+        "properties": {
+          "dVariable": {
+            "type": "object",
+            "additionalProperties": {
+              "type": "string"
+            }
+          },
+          "vClaveProyecto": {
+            "type": "string"
+          }
+        },
+        "required": []
+      }
+    }
+  ]
+}
